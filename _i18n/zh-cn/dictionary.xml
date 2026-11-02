@@ -1107,4 +1107,8 @@
   <block id="53d93e9fac55ddfe7c501887d49a96ea" category="doc">将 VM 清单数据上传到 Workload Factory for VMware</block>
   <block id="ddff52126e082848348039b980fd1e5c" category="doc">在 Workload Factory for VMware 中查看架构完善的 EVS 结果</block>
   <block id="8ecb1fa68ebd7661685ea0dc78ce9cea" category="sidebar">适用于 VMware 的 NetApp Workload Factory 的新增功能</block>
+  <block id="d6ed55c5fa0490be9e9d07719ba741ce" category="doc">在 EVS TCO 计算器中支持 i7i.metal-24xl 和 i7i.metal-48xl 实例</block>
+  <block id="b6c3bb340d0b13e009a53c6c8a2b9219" category="paragraph">EVS TCO 计算器现在支持 AWS i7i.metal-24xl 和 i7i.metal-48xl EC2 实例作为集群主机。与 i4i.metal 配置相比，i7i.metal-24xl 实例将计算的 EVS 起始成本降低了约 33%，将 vSAN 存储的 EVS 起始成本降低了 25%。</block>
+  <block id="e50148793a31ae443693925cfda40d91" category="paragraph">计算器比较所有实例类型并自动选择成本最低的选项。新的对比部分会并排显示 EVS 主机配置，以便更轻松地根据您的需求选择最佳设置。</block>
+  <block id="8b253c1d4259c21c8314fc85adcb31d6" category="section-title">2026年11月1日</block>
 </blocks>
