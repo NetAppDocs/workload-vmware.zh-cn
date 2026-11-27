@@ -7,7 +7,7 @@ summary: 在向NetApp技术支持部门提交支持案例之前，您需要向 W
 = 注册 NetApp Workload Factory 以获得 VMware 支持
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/workload-family/media/
 
 
 [role="lead"]
@@ -53,7 +53,7 @@ link:https://docs.netapp.com/us-en/storage-management-fsx-ontap/start/concept-fs
 “资源”页面应显示您的帐户已注册支持。
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-support-registration.png["屏幕截图、显示帐户序列号、绿色复选框以及注册支持的文本。"]
+image:screenshot-support-registration.png["屏幕截图、显示帐户序列号、绿色复选框以及注册支持的文本。"]
 
 +
 请注意，如果其他NetApp控制台用户尚未将NetApp支持站点帐户与其NetApp控制台登录名关联，则他们将看不到相同的支持注册状态。但是，这并不意味着您的NetApp帐户未注册支持。只要账户中有一位用户遵循了这些步骤，那么您的账户就注册成功了。
@@ -91,7 +91,7 @@ image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/sc
 
 . 从支持资源页面中找到您的帐户ID序列号。
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-serial-number.png["帮助菜单的屏幕截图，其中列出的第一个选项为支持"]
+image:screenshot-serial-number.png["帮助菜单的屏幕截图，其中列出的第一个选项为支持"]
 
 . 导航到 https://register.netapp.com["NetApp的支持注册站点"^] 并选择*我不是NetApp的注册客户*。
 . 填写必填字段(带有红色星号的字段)。
